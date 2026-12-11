@@ -1,6 +1,6 @@
 An interactive Business Intelligence (BI) dashboard built in **Tableau Public** using an original retail sales dataset prepared and cleaned with **Python (pandas)** in **VS Code**.
 
-- `Data/raw_sales_data.csv` — Raw retail sales dataset with duplicates, missing region values, and uncleaned text fields.
+- `Data/RawSalesData.csv` — Raw retail sales dataset with duplicates, missing region values, and uncleaned text fields.
 - `Data/CleanedSalesData.csv` — Cleaned dataset (23 records) with calculated `Gross_Sales`, `Discount_Amount`, `Net_Sales`, and `Estimated_Profit`.
 - `Scripts/CleanData.py` — Python cleaning and feature-engineering script.
 - `tableau/` — Packaged Tableau workbook (`.twbx`) / workbook files.
