@@ -1,0 +1,25 @@
+Order_ID,Order_Date,Region,Country,Customer_Segment,Customer_Name,Product_Category,Product_Name,Units_Sold,Unit_Price,Discount,Shipping_Cost
+ORD-2001,2025-01-05,North,India,Consumer,Aarav Sharma,Electronics,Wireless Mouse,15,799,0.10,120
+ORD-2002,2025-01-08,West,India,Corporate,Priya Nair,Office Supplies,Ergonomic Chair,4,6500,0.05,450
+ORD-2003,2025-01-12,South,India,Home Office,Rohan Kulkarni,Electronics,Mechanical Keyboard,8,2499,0.00,150
+ORD-2004,2025-01-15,East,India,Consumer,Ananya Das,Furniture,Study Desk,3,8200,0.15,600
+ORD-2005,2025-01-19,,India,Corporate,Vikram Mehta,Electronics,USB-C Hub,20,1299,0.05,100
+ORD-2006,2025-01-23,West,India,Consumer,Sneha Joshi,Office Supplies,A4 Printer Paper Box,30,450,0.00,180
+ORD-2007,2025-02-02,North,India,Home Office,Kabir Verma,Furniture,Bookshelf Unit,5,5400,0.10,350
+ORD-2008,2025-02-06,South,India,Corporate,Meera Iyer,Electronics,Noise Cancelling Headphones,6,4999,0.12,200
+ORD-2009,2025-02-11,East,India,Consumer,Arjun Chatterjee,Office Supplies,Desk Organizer Set,18,599,0.00,90
+ORD-2010,2025-02-15,West,India,Home Office,Neha Deshmukh,Electronics,Portable Monitor,2,11500,0.08,300
+ORD-2011,2025-02-20,North,India,Consumer,Devansh Malhotra,Furniture,Office Task Stool,7,3200,0.05,220
+ORD-2012,2025-03-01,South,India,Corporate,Kavita Menon,Office Supplies,Whiteboard Kit,10,1499,0.10,160
+ORD-2013,2025-03-05,East,India,Home Office,Siddharth Roy,Electronics,Webcam HD,12,1899,0.00,110
+ORD-2014,2025-03-10,West,India,Consumer,Pooja Sawant,Furniture,Compact Coffee Table,4,4600,0.10,280
+ORD-2015,2025-03-14,North,India,Corporate,Raghav Gupta,Electronics,Smart Desk Lamp,9,1799,0.05,130
+ORD-2016,2025-03-18,South,India,Consumer,Divya Krishnan,Office Supplies,Gel Pen Pack (24),25,299,0.00,75
+ORD-2017,2025-03-22,East,India,Corporate,Abhishek Sen,Furniture,Ergonomic Footrest,11,1350,0.05,95
+ORD-2018,2025-03-26,West,India,Home Office,Tanvi Patwardhan,Electronics,External SSD 1TB,5,6899,0.10,150
+ORD-2005,2025-01-19,,India,Corporate,Vikram Mehta,Electronics,USB-C Hub,20,1299,0.05,100
+ORD-2019,2025-04-02,North,India,Consumer,Nikhil Bansal,Office Supplies,Filing Cabinet Drawer,3,3900,0.10,260
+ORD-2020,2025-04-07,South,India,Home Office,Shruti Hegde,Electronics,Wireless Charger Stand,14,1199,0.00,100
+ORD-2021,2025-04-12,East,India,Corporate,Sourav Mukherjee,Office Supplies,Thermal Label Printer,4,5200,0.08,210
+ORD-2022,2025-04-18,West,India,Consumer,Rutuja Kadam,Furniture,Folding Laptop Table,9,2150,0.05,140
+ORD-2023,2025-04-24,North,India,Home Office,Harshvardhan Singh,Electronics,Bluetooth Speaker,7,2799,0.10,125
